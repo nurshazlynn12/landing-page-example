@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the page scale properly on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TutorHop — Book Trusted Tutors in Minutes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#top" class="logo">Tutor<span>Hop</span></a>
+
+      <!-- Hamburger button (only visible on small screens) -->
+      <button
+        id="menuToggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <nav id="navLinks" class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Book a Tutor</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Simple 1-on-1 tutoring</p>
+          <h1>Find and book the right tutor in under two minutes.</h1>
+          <p class="lead">
+            Skip the endless group chats. Pick a vetted tutor, lock in a time slot,
+            and get clear progress notes after every lesson—online or at home.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">See Plans &amp; Book</a>
+            <a
+              href="https://wa.me/60123456789?text=Hi%20TutorHop%2C%20I%27d%20like%20help%20finding%20a%20tutor."
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Simple mock booking card (no external image needed) -->
+        <div class="hero-card" aria-label="Sample tutor booking card">
+          <div class="tutor-header">
+            <div class="avatar" aria-hidden="true">AL</div>
+            <div>
+              <p class="tutor-name">Aina Lim</p>
+              <p class="tutor-meta">4.9 ★ &middot; 120+ lessons completed</p>
+            </div>
+          </div>
+
+          <div class="subject-tags">
+            <span>Mathematics</span>
+            <span>Physics</span>
+            <span>Exam Prep</span>
+          </div>
+
+          <p class="slots-label">Next open slots</p>
+          <div class="slots-grid">
+            <span class="slot">Thu, 5:00 PM</span>
+            <span class="slot selected">Sat, 10:00 AM</span>
+            <span class="slot">Sun, 2:00 PM</span>
+          </div>
+
+          <div class="card-footer">
+            <span>Instant booking &middot; Free reschedule</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (3 Features) -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Why parents and students pick TutorHop</h2>
+          <p>Everything you need to keep weekly lessons calm, consistent, and effective.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linejoin="round" />
+                <path d="m9 12 2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Vetted Tutors Only</h3>
+            <p>
+              Every tutor passes an ID check, subject review, and demo lesson before appearing in the app.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>One-Tap Scheduling</h3>
+            <p>
+              Book recurring slots or move a class with 12 hours' notice—no awkward back-and-forth texts.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19h16M7 16v-4M12 16V8M17 16v-6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Lesson Progress Notes</h3>
+            <p>
+              Get a short summary after every session showing what was covered, homework assigned, and next steps.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Simple, transparent pricing</h2>
+          <p>No lock-in contracts. Pause or switch plans anytime.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Single Lesson</h3>
+            <p class="price-desc">Best for trying a tutor or quick exam revision.</p>
+            <p class="price">RM 60 <span>/ session</span></p>
+            <ul class="price-list">
+              <li>1-hour 1-on-1 lesson</li>
+              <li>Online or in-person option</li>
+              <li>Post-lesson summary note</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan" data-plan="Single Lesson (RM 60)">
+              Choose Single Lesson
+            </button>
+          </article>
+
+          <article class="price-card popular">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Starter Pack</h3>
+            <p class="price-desc">Steady weekly support for one core subject.</p>
+            <p class="price">RM 210 <span>/ month</span></p>
+            <ul class="price-list">
+              <li>4 one-hour sessions (save RM 30)</li>
+              <li>Matched with a dedicated tutor</li>
+              <li>Free rescheduling anytime</li>
+              <li>Weekly parent progress notes</li>
+            </ul>
+            <button type="button" class="btn btn-primary choose-plan" data-plan="Starter Pack (RM 210/month)">
+              Choose Starter Pack
+            </button>
+          </article>
+
+          <article class="price-card">
+            <h3>Exam Boost</h3>
+            <p class="price-desc">Ideal for multiple subjects or upcoming finals.</p>
+            <p class="price">RM 380 <span>/ month</span></p>
+            <ul class="price-list">
+              <li>8 one-hour sessions (save RM 100)</li>
+              <li>Mix up to 2 subjects</li>
+              <li>Priority weekend time slots</li>
+              <li>Monthly mock quiz review</li>
+            </ul>
+            <button type="button" class="btn btn-outline choose-plan" data-plan="Exam Boost (RM 380/month)">
+              Choose Exam Boost
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-heading">
+          <h2>Frequently asked questions</h2>
+          <p>Quick answers before you book your first lesson.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How do I book my first lesson?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Choose a plan above, enter your subject and preferred day, and send the pre-filled
+                  WhatsApp message. Our team replies with matching tutors and open slots within an hour.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Can I reschedule or cancel a class?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Yes. You can reschedule free of charge up to 12 hours before the lesson starts.
+                  Unused monthly sessions roll over for 30 days.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Which subjects and levels do you cover?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  We cover primary school through pre-university, including Mathematics, Additional Math,
+                  English, Bahasa Melayu, Science, Physics, Chemistry, and Biology.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>What if the tutor isn't the right fit?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>
+                  Message us anytime and we will match you with a new tutor at zero extra fee.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p><strong>TutorHop</strong> &middot; Booking made easy for students and parents.</p>
+      <p class="copyright">&copy; 2026 TutorHop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/60123456789?text=Hi%20TutorHop%2C%20I%20have%20a%20question%20about%20tutoring."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with TutorHop on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 13.99c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z" />
+    </svg>
+    <span class="whatsapp-label">WhatsApp Us</span>
+  </a>
+
+  <!-- Quick Booking Modal (opens when a user clicks a pricing button) -->
+  <div id="bookingModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" id="closeModal" class="modal-close" aria-label="Close booking popup">&times;</button>
+      <h2 id="modalTitle">Request your tutor</h2>
+      <p class="modal-plan">Selected plan: <strong id="selectedPlanName">Starter Pack</strong></p>
+
+      <form id="bookingForm" class="booking-form">
+        <label for="studentName">Your Name</label>
+        <input id="studentName" type="text" placeholder="e.g., Daniel Tan" required />
+
+        <label for="subject">Subject</label>
+        <select id="subject">
+          <option value="Mathematics">Mathematics</option>
+          <option value="Additional Math">Additional Math</option>
+          <option value="English">English</option>
+          <option value="Bahasa Melayu">Bahasa Melayu</option>
+          <option value="Science">Science</option>
+          <option value="Physics">Physics</option>
+          <option value="Chemistry">Chemistry</option>
+        </select>
+
+        <label for="preferredDay">Preferred Day &amp; Time</label>
+        <input id="preferredDay" type="text" placeholder="e.g., Saturday morning" />
+
+        <p id="formError" class="form-error" hidden></p>
+
+        <button type="submit" class="btn btn-whatsapp btn-block">
+          Continue on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
